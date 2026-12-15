@@ -1,2 +1,2 @@
-# coidgo-fuente-
-Codigo de implementacion
+#Explicacion del algoritmo 
+
